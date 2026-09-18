@@ -1,0 +1,19 @@
+# stale-order-sweep-go-sweep-ecommerce-go-m
+
+> Periodic cleanup sweep for stale checkout and fulfillment records.
+
+## What this repository proves
+
+User outcome: A single-binary sweep with a focused stale-order decision and Infrai scheduling boundary.
+Use case: ecommerce-cleanup
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `/v1/cron/create`
+
+Infrai capabilities used: cron.create, queue.publish
+Runnable entry points: see README.md
+Verification sources: `cleanup_sweep_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
